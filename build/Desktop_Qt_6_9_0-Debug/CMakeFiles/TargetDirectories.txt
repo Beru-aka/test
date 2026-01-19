@@ -1,0 +1,5 @@
+/home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/CMakeFiles/Test_X3322.dir
+/home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/CMakeFiles/edit_cache.dir
+/home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/CMakeFiles/rebuild_cache.dir
+/home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/CMakeFiles/Test_X3322_autogen_timestamp_deps.dir
+/home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/CMakeFiles/Test_X3322_autogen.dir

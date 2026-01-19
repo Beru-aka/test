@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_Test_X3322_FILE /home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/Test_X3322)
+set(__QT_DEPLOY_TARGET_Test_X3322_TYPE EXECUTABLE)
