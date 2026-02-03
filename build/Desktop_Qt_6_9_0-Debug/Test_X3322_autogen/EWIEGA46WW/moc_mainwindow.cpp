@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../../../mainwindow.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -41,22 +42,22 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "MainWindow",
         "on_btnConnecter_clicked",
         "",
-        "on_btnRelay1On_clicked",
-        "on_btnRelay1Off_clicked",
-        "on_btnRelay2On_clicked",
-        "on_btnRelay2Off_clicked"
+        "on_btnMarche_clicked",
+        "on_btnArret_clicked",
+        "on_btnQuitter_clicked",
+        "on_btnClearLog_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Slot 'on_btnConnecter_clicked'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnRelay1On_clicked'
+        // Slot 'on_btnMarche_clicked'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnRelay1Off_clicked'
+        // Slot 'on_btnArret_clicked'
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnRelay2On_clicked'
+        // Slot 'on_btnQuitter_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnRelay2Off_clicked'
+        // Slot 'on_btnClearLog_clicked'
         QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
@@ -82,10 +83,10 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->on_btnConnecter_clicked(); break;
-        case 1: _t->on_btnRelay1On_clicked(); break;
-        case 2: _t->on_btnRelay1Off_clicked(); break;
-        case 3: _t->on_btnRelay2On_clicked(); break;
-        case 4: _t->on_btnRelay2Off_clicked(); break;
+        case 1: _t->on_btnMarche_clicked(); break;
+        case 2: _t->on_btnArret_clicked(); break;
+        case 3: _t->on_btnQuitter_clicked(); break;
+        case 4: _t->on_btnClearLog_clicked(); break;
         default: ;
         }
     }

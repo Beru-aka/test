@@ -11,10 +11,12 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QLabel>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QPushButton>
 #include <QtWidgets/QStatusBar>
+#include <QtWidgets/QTextEdit>
 #include <QtWidgets/QWidget>
 
 QT_BEGIN_NAMESPACE
@@ -24,10 +26,15 @@ class Ui_MainWindow
 public:
     QWidget *centralwidget;
     QPushButton *btnConnecter;
-    QPushButton *btnRelay1On;
-    QPushButton *btnRelay1Off;
-    QPushButton *btnRelay2On;
-    QPushButton *btnRelay2Off;
+    QLabel *ledInput1;
+    QLabel *ledInput2;
+    QLabel *ledInput3;
+    QLabel *ledInput4;
+    QPushButton *btnQuitter;
+    QTextEdit *txtLogs;
+    QPushButton *btnMarche;
+    QPushButton *btnArret;
+    QPushButton *btnClearLog;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -35,28 +42,44 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(800, 600);
+        MainWindow->resize(636, 600);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
         btnConnecter = new QPushButton(centralwidget);
         btnConnecter->setObjectName("btnConnecter");
         btnConnecter->setGeometry(QRect(10, 20, 171, 25));
-        btnRelay1On = new QPushButton(centralwidget);
-        btnRelay1On->setObjectName("btnRelay1On");
-        btnRelay1On->setGeometry(QRect(210, 60, 161, 25));
-        btnRelay1Off = new QPushButton(centralwidget);
-        btnRelay1Off->setObjectName("btnRelay1Off");
-        btnRelay1Off->setGeometry(QRect(210, 100, 161, 25));
-        btnRelay2On = new QPushButton(centralwidget);
-        btnRelay2On->setObjectName("btnRelay2On");
-        btnRelay2On->setGeometry(QRect(210, 160, 161, 25));
-        btnRelay2Off = new QPushButton(centralwidget);
-        btnRelay2Off->setObjectName("btnRelay2Off");
-        btnRelay2Off->setGeometry(QRect(210, 200, 161, 25));
+        ledInput1 = new QLabel(centralwidget);
+        ledInput1->setObjectName("ledInput1");
+        ledInput1->setGeometry(QRect(20, 340, 91, 17));
+        ledInput2 = new QLabel(centralwidget);
+        ledInput2->setObjectName("ledInput2");
+        ledInput2->setGeometry(QRect(20, 370, 91, 17));
+        ledInput3 = new QLabel(centralwidget);
+        ledInput3->setObjectName("ledInput3");
+        ledInput3->setGeometry(QRect(20, 400, 54, 17));
+        ledInput4 = new QLabel(centralwidget);
+        ledInput4->setObjectName("ledInput4");
+        ledInput4->setGeometry(QRect(20, 420, 54, 17));
+        btnQuitter = new QPushButton(centralwidget);
+        btnQuitter->setObjectName("btnQuitter");
+        btnQuitter->setGeometry(QRect(530, 510, 80, 25));
+        txtLogs = new QTextEdit(centralwidget);
+        txtLogs->setObjectName("txtLogs");
+        txtLogs->setGeometry(QRect(180, 330, 301, 201));
+        txtLogs->setReadOnly(true);
+        btnMarche = new QPushButton(centralwidget);
+        btnMarche->setObjectName("btnMarche");
+        btnMarche->setGeometry(QRect(250, 50, 80, 25));
+        btnArret = new QPushButton(centralwidget);
+        btnArret->setObjectName("btnArret");
+        btnArret->setGeometry(QRect(350, 50, 80, 25));
+        btnClearLog = new QPushButton(centralwidget);
+        btnClearLog->setObjectName("btnClearLog");
+        btnClearLog->setGeometry(QRect(490, 330, 80, 25));
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
-        menubar->setGeometry(QRect(0, 0, 800, 22));
+        menubar->setGeometry(QRect(0, 0, 636, 22));
         MainWindow->setMenuBar(menubar);
         statusbar = new QStatusBar(MainWindow);
         statusbar->setObjectName("statusbar");
@@ -71,10 +94,14 @@ public:
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "MainWindow", nullptr));
         btnConnecter->setText(QCoreApplication::translate("MainWindow", "Se connecter au X_332", nullptr));
-        btnRelay1On->setText(QCoreApplication::translate("MainWindow", "Allumer le relais n\302\2601", nullptr));
-        btnRelay1Off->setText(QCoreApplication::translate("MainWindow", "Eteindre le relais n\302\2601", nullptr));
-        btnRelay2On->setText(QCoreApplication::translate("MainWindow", "Eteindre le relais n\302\2602", nullptr));
-        btnRelay2Off->setText(QCoreApplication::translate("MainWindow", "Allumer le relais n\302\2602", nullptr));
+        ledInput1->setText(QCoreApplication::translate("MainWindow", "Led Etat Marche", nullptr));
+        ledInput2->setText(QCoreApplication::translate("MainWindow", "Led Etat Arret", nullptr));
+        ledInput3->setText(QCoreApplication::translate("MainWindow", "ledInput3", nullptr));
+        ledInput4->setText(QCoreApplication::translate("MainWindow", "ledInput4", nullptr));
+        btnQuitter->setText(QCoreApplication::translate("MainWindow", "Quitter", nullptr));
+        btnMarche->setText(QCoreApplication::translate("MainWindow", "Marche", nullptr));
+        btnArret->setText(QCoreApplication::translate("MainWindow", "Arret ", nullptr));
+        btnClearLog->setText(QCoreApplication::translate("MainWindow", "clear", nullptr));
     } // retranslateUi
 
 };

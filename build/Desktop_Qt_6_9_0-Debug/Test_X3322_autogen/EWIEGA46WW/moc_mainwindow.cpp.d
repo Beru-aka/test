@@ -1,5 +1,6 @@
 /home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/Test_X3322_autogen/EWIEGA46WW/moc_mainwindow.cpp: /home/felix/Test_X3322/mainwindow.h \
   /home/felix/Test_X3322/build/Desktop_Qt_6_9_0-Debug/Test_X3322_autogen/moc_predefs.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/QTimer \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q17memory.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q20functional.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q20iterator.h \
@@ -7,6 +8,7 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q20type_traits.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q20utility.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/q23utility.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qabstracteventdispatcher.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qalgorithms.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qanystringview.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qarraydata.h \
@@ -16,6 +18,7 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qatomic.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qatomic_cxx11.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qbasictimer.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qbindingstorage.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qbytearray.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qbytearrayalgorithms.h \
@@ -34,8 +37,11 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qcontiguouscache.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qdatastream.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qdeadlinetimer.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qdebug.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qelapsedtimer.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qendian.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qeventloop.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qexceptionhandling.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qflags.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qfloat16.h \
@@ -110,6 +116,7 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtenvironmentvariables.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtextstream.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtformat_impl.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtimer.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtmetamacros.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtnoop.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtpreprocessorsupport.h \
@@ -120,6 +127,7 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtversionchecks.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtypeinfo.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qtypes.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qurl.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qutf8stringview.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qvariant.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtCore/qvarlengtharray.h \
@@ -140,12 +148,14 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qkeysequence.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpaintdevice.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpalette.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpicture.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpixelformat.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpixmap.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qpolygon.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qregion.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qrgb.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qrgba64.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qtextdocument.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qtgui-config.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qtguiexports.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtGui/qtguiglobal.h \
@@ -158,7 +168,10 @@
   /home/felix/Qt/6.9.0/gcc_64/include/QtNetwork/qtnetwork-config.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtNetwork/qtnetworkexports.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtNetwork/qtnetworkglobal.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/QLabel \
   /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/QMainWindow \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/qframe.h \
+  /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/qlabel.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/qmainwindow.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/qsizepolicy.h \
   /home/felix/Qt/6.9.0/gcc_64/include/QtWidgets/qtabwidget.h \

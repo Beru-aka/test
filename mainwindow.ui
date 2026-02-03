@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
+    <width>636</width>
     <height>600</height>
    </rect>
   </property>
@@ -27,56 +27,134 @@
      <string>Se connecter au X_332</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="btnRelay1On">
+   <widget class="QLabel" name="ledInput1">
     <property name="geometry">
      <rect>
-      <x>210</x>
-      <y>60</y>
-      <width>161</width>
+      <x>20</x>
+      <y>340</y>
+      <width>91</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tapis Avance</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ledInput2">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>400</y>
+      <width>91</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tapis arreter </string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ledInput3">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>370</y>
+      <width>91</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tapis Recule</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnQuitter">
+    <property name="geometry">
+     <rect>
+      <x>530</x>
+      <y>510</y>
+      <width>80</width>
       <height>25</height>
      </rect>
     </property>
     <property name="text">
-     <string>Allumer le relais n°1</string>
+     <string>Quitter</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="btnRelay1Off">
+   <widget class="QTextEdit" name="txtLogs">
     <property name="geometry">
      <rect>
-      <x>210</x>
+      <x>170</x>
+      <y>330</y>
+      <width>301</width>
+      <height>201</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnMarche">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>80</y>
+      <width>80</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Marche</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnArret">
+    <property name="geometry">
+     <rect>
+      <x>350</x>
       <y>100</y>
-      <width>161</width>
+      <width>80</width>
       <height>25</height>
      </rect>
     </property>
     <property name="text">
-     <string>Eteindre le relais n°1</string>
+     <string>Arret </string>
     </property>
    </widget>
-   <widget class="QPushButton" name="btnRelay2On">
+   <widget class="QPushButton" name="btnClearLog">
     <property name="geometry">
      <rect>
-      <x>210</x>
-      <y>160</y>
-      <width>161</width>
+      <x>490</x>
+      <y>330</y>
+      <width>80</width>
       <height>25</height>
      </rect>
     </property>
     <property name="text">
-     <string>Eteindre le relais n°2</string>
+     <string>clear</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="btnRelay2Off">
+   <widget class="QPushButton" name="btnReculer">
     <property name="geometry">
      <rect>
-      <x>210</x>
-      <y>200</y>
-      <width>161</width>
+      <x>250</x>
+      <y>120</y>
+      <width>80</width>
       <height>25</height>
      </rect>
     </property>
     <property name="text">
-     <string>Allumer le relais n°2</string>
+     <string>reculer</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnDeconnecter">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>20</y>
+      <width>141</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Se déconnecter</string>
     </property>
    </widget>
   </widget>
@@ -85,7 +163,7 @@
     <rect>
      <x>0</x>
      <y>0</y>
-     <width>800</width>
+     <width>636</width>
      <height>22</height>
     </rect>
    </property>
